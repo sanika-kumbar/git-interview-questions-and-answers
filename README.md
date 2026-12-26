@@ -121,3 +121,43 @@
 30. **How do you squash commits?**  
 	Use interactive rebase: `git rebase -i HEAD~n` and mark commits as squash.  
 	**Example:** `git rebase -i HEAD~3` to squash the last 3 commits.
+
+31. **What is `git blame` used for?**  
+	It shows when and by whom each line of a file was last changed.  
+	**Example:** `git blame app.js` identifies the commit and author for every line.
+
+32. **What is `HEAD` in Git?**  
+	`HEAD` is a reference to the currently checked-out commit or branch.  
+	**Example:** `git show HEAD` displays the latest commit on the current branch.
+
+33. **What is the difference between `git merge` and `git rebase --onto`?**  
+	`git merge` joins two histories, while `git rebase --onto` moves selected commits onto a different base.  
+	**Example:** `git rebase --onto main feature-base feature-topic` moves `feature-topic` commits onto `main`.
+
+34. **What is cherry-picking in Git?**  
+	Cherry-picking applies the changes from a specific commit to the current branch.  
+	**Example:** `git cherry-pick a1b2c3d` adds that commit's changes to the current branch.
+
+35. **What is a Git reflog?**  
+	A reflog is a local record of where `HEAD` and branch pointers have moved.  
+	**Example:** `git reflog` helps recover commits that are no longer reachable.
+
+36. **How do you reset a branch to a previous commit?**  
+	Use `git reset` with `--soft`, `--mixed`, or `--hard` depending on whether you want to keep changes.  
+	**Example:** `git reset --hard HEAD~1` moves the branch back one commit and discards committed changes.
+
+37. **What is a protected branch?**  
+	A protected branch is a branch with rules that prevent unsafe or unauthorized changes.  
+	**Example:** GitHub may require pull requests and passing checks before changes reach `main`.
+
+38. **What is `git clean` used for?**  
+	It removes untracked files and directories from the working tree.  
+	**Example:** `git clean -fd` removes untracked files and directories.
+
+39. **What is the difference between a lightweight and an annotated tag?**  
+	A lightweight tag is a direct reference to a commit; an annotated tag is a stored Git object with metadata.  
+	**Example:** `git tag v1.0` creates a lightweight tag, while `git tag -a v1.0 -m "Version 1.0"` creates an annotated tag.
+
+40. **What is Git LFS?**  
+	Git LFS is a Git extension that stores large files outside the repository and downloads pointers with the checkout.  
+	**Example:** `git lfs track "*.psd"` configures Git LFS to manage Photoshop files.
